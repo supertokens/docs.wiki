@@ -1,16 +1,16 @@
-# Structure
+## Structure
 
-## What goes in recipe docs
+### What goes in recipe docs
 TODO
 
-## What goes in SDK level docs
+### What goes in SDK level docs
 TODO
 
-# Custom tooling
+## Custom tooling
 
-## About COPY DOCS directive
+### About COPY DOCS directive
 TODO
 
 
-# Other points
+## Other points
 - When linking to within the same docusaurus project, use relative path, else, use absolute path 
