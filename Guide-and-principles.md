@@ -26,5 +26,9 @@
    Here we see that the contents of this docs will be copied from `/website/docs/usage/override/functions.md`. Specifically, everything below the `<!-- ./website/docs/usage/override/functions.md -->` line.
 - When editing a `.md` file, please be sure to check if it has the `<!-- COPY DOCS -->` directive on top. If it does, then go and change that file instead.
 
+### About running JS on each page load
+- The file `docs/static/scripts/commonDocsBuilder.js`, is loaded on each page load and can run any JS and modify the page content.
+- After running all the JS, it shows the page content so that there is no flicker.
+
 # Other important points
 - When linking to within the same docusaurus project, use relative path, else, use absolute path 
